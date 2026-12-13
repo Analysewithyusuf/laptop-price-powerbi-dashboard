@@ -4,7 +4,7 @@ An interactive Power BI dashboard that analyzes 1,273 laptops across companies, 
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Dataset
 
@@ -61,8 +61,8 @@ Windows 10, with 1,047 laptops (about 83%).
 
 ```
 ├── laptopData.csv
-├── laptop-price-dashboard.pbix
-├── dashboard.png
+├── laptop-details-dashboard.pbix
+├── Dashboard.png
 └── README.md
 ```
 
