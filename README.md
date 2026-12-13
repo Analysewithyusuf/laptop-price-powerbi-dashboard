@@ -17,9 +17,6 @@ An interactive Power BI dashboard that analyzes 1,273 laptops across companies, 
 ## Data Cleaning (Power Query)
 
 - Removed the extra index column (`Unnamed: 0`)
-- Converted `Ram` to `RAM_GB` (whole number)
-- Converted `Weight` to `Weight_kg` (decimal)
-- Split `Memory` into `Storage_GB` and `Storage_Type` (SSD, HDD, Flash, Hybrid)
 - Extracted `Resolution`, `Touchscreen`, `IPS_Panel`, `Cpu_Brand`, and `Gpu_Brand` from text columns
 
 ## DAX Measures
@@ -28,10 +25,8 @@ An interactive Power BI dashboard that analyzes 1,273 laptops across companies, 
 Total Laptops = COUNTROWS(Laptops)
 Avg Price = AVERAGE(Laptops[Price])
 Avg RAM (GB) = AVERAGE(Laptops[RAM_GB])
-Avg Weight (kg) = AVERAGE(Laptops[Weight_kg])
+Avg Weight (kg) = AVERAGE(Laptops[Weight)
 Avg Screen Size = AVERAGE(Laptops[Inches])
-Touchscreen % = DIVIDE(CALCULATE(COUNTROWS(Laptops), Laptops[Touchscreen] = TRUE()), COUNTROWS(Laptops))
-IPS Panel % = DIVIDE(CALCULATE(COUNTROWS(Laptops), Laptops[IPS_Panel] = TRUE()), COUNTROWS(Laptops))
 ```
 
 ## Key Questions and Answers
