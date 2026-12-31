@@ -1,4 +1,4 @@
-# Laptop Price Analysis: Power BI Dashboard
+# Laptop Hub: Power BI Dashboard
 
 An interactive Power BI dashboard that analyzes 1,273 laptops across companies, laptop types, RAM, storage, operating systems, and prices.
 
